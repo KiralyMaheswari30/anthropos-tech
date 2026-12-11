@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ANTHROPOS TECH - panduan wisata bernuansa Islami di Salatiga: masjid, pesantren, taman religi, dan makam tokoh.">
+    <title>ANTHROPOS TECH - Wisata Bernuansa Islami di Salatiga</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <!-- ===== NAVBAR: logo + menu (jadi hamburger di HP) ===== -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="brand" href="#beranda" aria-label="ANTHROPOS TECH - beranda">
+                <img src="foto/logo.png" alt="ANTHROPOS TECH">
+            </a>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav id="navMenu" class="nav-menu">
+                <a class="menu-link" href="#beranda">Beranda</a>
+                <a class="menu-link" href="#objek">Objek Wisata</a>
+                <a class="menu-link" href="#panduan">Panduan</a>
+                <a class="menu-link" href="#jadwal-sholat">Jadwal Sholat</a>
+                <a class="menu-link" href="#tentang">Tentang Kami</a>
+                <a class="menu-link nav-cta" href="#bantuan">Bantuan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO: bagian pembuka (sapaan diisi oleh script2.js) ===== -->
+        <section id="beranda" class="hero">
+            <div class="container hero-inner">
+                <span class="badge badge-light">Salatiga, Jawa Tengah</span>
+                <h1>Panduan Wisata Bernuansa Islami di Salatiga</h1>
+                <p id="sapaan" class="hero-sapaan">Memuat sapaan...</p>
+                <p class="hero-desc">Temukan masjid, pesantren, taman religi, hingga makam tokoh yang layak dikunjungi,
+                    lengkap dengan deskripsi, foto, video, dan peta lokasi.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#objek">Jelajahi Tempat</a>
+                    <a class="btn btn-ghost" href="#panduan">Panduan Berkunjung</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TEKS BERJALAN (diisi oleh script2.js) ===== -->
+        <div class="ticker" role="status">
+            <div class="ticker-inner"><span id="teks-berjalan">Memuat informasi jadwal khusus...</span></div>
+        </div>
+
+        <!-- ===== OBJEK WISATA: filter + urutan + kartu (kartu dibuat oleh script2.js) ===== -->
+        <section id="objek" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Destinasi</span>
+                    <h2>Tempat Wisata Bernuansa Islami di Salatiga</h2>
+                    <p>Tempat pilihan untuk wisata religi di Salatiga.</p>
+                </div>
+
+                <div class="controls">
+                    <div class="dropdown">
+                        <button type="button" class="pill pill-select" id="filterBtn" aria-haspopup="true">
+                            <span id="filterLabel">Semua objek</span>
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 9l7 7 7-7" />
+                            </svg>
+                        </button>
+                        <ul class="menu" id="filterMenu" hidden></ul>
+                    </div>
+
+                    <div class="dropdown">
+                        <button type="button" class="pill pill-plain" id="sortBtn">
+                            <span id="sortLabel">Urutkan: Rekomendasi</span>
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 9l7 7 7-7" />
+                            </svg>
+                        </button>
+                        <ul class="menu menu-right" id="sortMenu" hidden>
+                            <li data-sort="default" class="active">Rekomendasi</li>
+                            <li data-sort="az">Nama (A–Z)</li>
+                            <li data-sort="za">Nama (Z–A)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="list" id="list"></div>
+                <p class="empty" id="empty" hidden>Tidak ada tempat yang cocok.</p>
+            </div>
+        </section>
+
+        <!-- ===== PANDUAN: empat kartu bernomor ===== -->
+        <section id="panduan" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Panduan</span>
+                    <h2>Panduan Berkunjung</h2>
+                    <p>Empat adab sederhana agar kunjunganmu nyaman bagi semua orang.</p>
+                </div>
+
+                <ol class="steps">
+                    <li>
+                        <span class="step-no">1</span>
+                        <div><strong>Berpakaian sopan</strong><span>Kenakan pakaian yang menutup aurat.</span></div>
+                    </li>
+                    <li>
+                        <span class="step-no">2</span>
+                        <div><strong>Hormati waktu ibadah</strong><span>Jangan mengganggu jamaah yang sedang sholat.</span></div>
+                    </li>
+                    <li>
+                        <span class="step-no">3</span>
+                        <div><strong>Jaga kebersihan</strong><span>Buang sampah pada tempatnya.</span></div>
+                    </li>
+                    <li>
+                        <span class="step-no">4</span>
+                        <div><strong>Minta izin saat memotret</strong><span>Tanyakan dulu sebelum memotret jamaah.</span></div>
+                    </li>
+                </ol>
+
+                <p class="tip-line"><strong>Tips:</strong> datang lebih pagi, bawa air minum, dan pakai alas kaki yang mudah dilepas.</p>
+            </div>
+        </section>
+
+        <!-- ===== JADWAL SHOLAT: isi kartunya dari API Aladhan (script2.js + api/api-aladhan.js) ===== -->
+        <section id="jadwal-sholat" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Jadwal Sholat</span>
+                    <h2>Jadwal Sholat Salatiga</h2>
+                    <p id="sholat-tanggal">Memuat tanggal...</p>
+                </div>
+
+                <div class="sholat-next" role="status" aria-live="polite">
+                    <span class="sholat-next-label">Sholat berikutnya</span>
+                    <strong id="sholat-next-nama">-</strong>
+                    <span class="sholat-countdown" id="sholat-countdown">--:--:--</span>
+                </div>
+
+                <div class="sholat-grid" id="sholat-grid">
+                    <p class="empty">Memuat data jadwal sholat...</p>
+                </div>
+
+                <p class="sholat-note" id="sholat-sumber"></p>
+            </div>
+        </section>
+
+        <!-- ===== TENTANG ===== -->
+        <section id="tentang" class="section section-alt">
+            <div class="container about">
+                <span class="eyebrow">Tentang</span>
+                <h2>Tentang Website Kami</h2>
+                <p>ANTHROPOS TECH adalah website panduan wisata yang membantu kamu menemukan tempat-tempat bernuansa
+                    Islami di Salatiga, mulai dari masjid hingga makam tokoh.</p>
+                <p>Kami menyajikan informasi secara ringkas dan mudah dibaca agar perjalananmu lebih terencana.</p>
+            </div>
+        </section>
+
+        <!-- ===== BANTUAN / HELPDESK ===== -->
+        <section id="bantuan" class="section cta">
+            <div class="container">
+                <h2>Helpdesk</h2>
+                <p>Ada pertanyaan atau saran? Hubungi kami lewat Instagram atau WhatsApp.</p>
+                <div class="helpdesk-links">
+                    <a class="btn btn-gold" href="https://www.instagram.com/anthropostech.id?dlrf=Y3ZqcTVybXp5ZXRv"
+                        target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                        </svg>
+                        Instagram
+                    </a>
+                    <a class="btn btn-ghost" href="https://wa.me/qr/COJITGCDBE44L1" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6L3 21z" />
+                            <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8c-.8-.4-1.6-1.2-2-2l.8-1-1-2L9 9.5z" />
+                        </svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HALAMAN DETAIL: tersembunyi, muncul saat kartu diklik (alamat #tempat-1 dst.) ===== -->
+        <section id="detail" class="section" hidden>
+            <div class="container">
+                <a class="back" href="#objek">&larr; Kembali ke daftar</a>
+
+                <div class="detail-grid">
+                    <!-- 1. Nama wisata -->
+                    <div class="detail-info detail-head">
+                        <span class="badge" id="d-jenis"></span>
+                        <h1 id="d-nama"></h1>
+                    </div>
+
+                    <!-- 2. Dokumentasi (foto & video) -->
+                    <div class="detail-info">
+                        <div class="slider">
+                            <div class="slider-track" id="d-media"></div>
+                            <button type="button" class="slider-btn slider-prev" id="d-kiri"
+                                aria-label="Sebelumnya">&#8249;</button>
+                            <button type="button" class="slider-btn slider-next" id="d-kanan"
+                                aria-label="Berikutnya">&#8250;</button>
+                        </div>
+                    </div>
+
+                    <!-- 3. Deskripsi -->
+                    <div class="detail-info">
+                        <h3 class="sub">Deskripsi</h3>
+                        <p id="d-deskripsi"></p>
+                    </div>
+
+                    <!-- 4. Peta lokasi (paling bawah) -->
+                    <div class="detail-info">
+                        <h3 class="sub">Peta lokasi wisata</h3>
+                        <div class="map-box">
+                            <iframe id="d-map-frame" title="Peta lokasi wisata" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <a class="map-overlay" id="d-map-link" href="#" target="_blank" rel="noopener"
+                                aria-label="Buka lokasi di Google Maps">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pager">
+                    <a class="btn btn-outline" id="prev" href="#objek">&larr; Sebelumnya</a>
+                    <a class="btn btn-outline" id="next" href="#objek">Berikutnya &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+            <p>&copy; 2026 ANTHROPOS TECH.</p>
+    </footer>
+
+    <!-- Urutan penting: data dulu, lalu API, terakhir script utama -->
+    <script src="js/data-objek.js" defer></script>
+    <script src="js/api-aladhan.js" defer></script>
+    <script src="script2.js" defer></script>
+</body>
+
+</html>
