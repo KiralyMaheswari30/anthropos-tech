@@ -480,3 +480,15 @@ a.card:hover .thumb img { transform: scale(1.06); }
   .detail-grid { gap: 8px; }
   .map-box { aspect-ratio: 21 / 9; }
 }
+
+/* Mencegah halaman bergeser/melebar ke kanan */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.detail-info,
+.slider {
+  min-width: 0;
+  max-width: 100%;
+}
